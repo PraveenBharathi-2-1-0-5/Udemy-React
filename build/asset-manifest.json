@@ -1,7 +1,7 @@
 {
   "files": {
-    "main.css": "/static/css/main.2488688a.css",
-    "main.js": "/static/js/main.773b7837.js",
+    "main.css": "/static/css/main.523beb6b.css",
+    "main.js": "/static/js/main.204736cd.js",
     "static/media/big-img.jpg": "/static/media/big-img.74fecae9854f631cc9ce.jpg",
     "static/media/img-2.png": "/static/media/img-2.192048e977a47c896f40.png",
     "static/media/img-3.png": "/static/media/img-3.7a11556aa646e6a34477.png",
@@ -18,11 +18,11 @@
     "static/media/logo-udemy-inverted.svg": "/static/media/logo-udemy-inverted.bc61c6989dd94540b76689ec30e1b7f5.svg",
     "static/media/volkswagen-light.svg": "/static/media/volkswagen-light.65245516321f31cf328b8ab42689d3e1.svg",
     "index.html": "/index.html",
-    "main.2488688a.css.map": "/static/css/main.2488688a.css.map",
-    "main.773b7837.js.map": "/static/js/main.773b7837.js.map"
+    "main.523beb6b.css.map": "/static/css/main.523beb6b.css.map",
+    "main.204736cd.js.map": "/static/js/main.204736cd.js.map"
   },
   "entrypoints": [
-    "static/css/main.2488688a.css",
-    "static/js/main.773b7837.js"
+    "static/css/main.523beb6b.css",
+    "static/js/main.204736cd.js"
   ]
 }
