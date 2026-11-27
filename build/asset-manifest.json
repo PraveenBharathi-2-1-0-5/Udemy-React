@@ -1,0 +1,28 @@
+{
+  "files": {
+    "main.css": "/static/css/main.2488688a.css",
+    "main.js": "/static/js/main.773b7837.js",
+    "static/media/big-img.jpg": "/static/media/big-img.74fecae9854f631cc9ce.jpg",
+    "static/media/img-2.png": "/static/media/img-2.192048e977a47c896f40.png",
+    "static/media/img-3.png": "/static/media/img-3.7a11556aa646e6a34477.png",
+    "static/media/course_img_5.jpg": "/static/media/course_img_5.7e28132e2d8ea0cf7a8f.jpg",
+    "static/media/course_img_3.jpg": "/static/media/course_img_3.1116e264a95f9ceda81b.jpg",
+    "static/media/course_img_4.jpg": "/static/media/course_img_4.dd5eab00bd0055412788.jpg",
+    "static/media/lightbulb.png": "/static/media/lightbulb.f08f9a7c2ea5f7684607.png",
+    "static/media/clone.jpg": "/static/media/clone.ee2b87ef8a1104839271.jpg",
+    "static/media/course_img_2.jpg": "/static/media/course_img_2.636ad2e1ec15a0142afb.jpg",
+    "static/media/course_img_1.jpg": "/static/media/course_img_1.fcf3750456ab38a1e953.jpg",
+    "static/media/eventbrite-light.svg": "/static/media/eventbrite-light.2a889053d0b37427db6291c87d5b0431.svg",
+    "static/media/nasdaq-light.svg": "/static/media/nasdaq-light.ee2c456c43ec53a8d5189591ce883e19.svg",
+    "static/media/netapp-light.svg": "/static/media/netapp-light.2c852f49b3dacd941a8b48847dfc5842.svg",
+    "static/media/logo-udemy-inverted.svg": "/static/media/logo-udemy-inverted.bc61c6989dd94540b76689ec30e1b7f5.svg",
+    "static/media/volkswagen-light.svg": "/static/media/volkswagen-light.65245516321f31cf328b8ab42689d3e1.svg",
+    "index.html": "/index.html",
+    "main.2488688a.css.map": "/static/css/main.2488688a.css.map",
+    "main.773b7837.js.map": "/static/js/main.773b7837.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.2488688a.css",
+    "static/js/main.773b7837.js"
+  ]
+}

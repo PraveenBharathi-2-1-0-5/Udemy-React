@@ -87,9 +87,9 @@ function Footer() {
                     </div>
                 </div>
 
-                <a className="cookie">Cookie settings</a>
+                <button className="cookie">Cookie settings</button>
 
-                <a>🌐 English</a>
+          <button type="button">🌐 English</button>
 
             </section>
 
