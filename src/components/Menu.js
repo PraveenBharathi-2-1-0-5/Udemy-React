@@ -1,4 +1,3 @@
-
 import React from "react";
 
 function Menu() {
@@ -18,11 +17,7 @@ function Menu() {
     return (
         <div className="menu">
             {categories.map((item, index) => (
-                <a
-                    className="menu-item"
-                    key={index}
-                    href={`#${item.toLowerCase().replace(/ & /g, "-").replace(/ /g, "-")}`}
-                >
+                <a className="menu-item" key={index} href="#">
                     {item}
                 </a>
             ))}
