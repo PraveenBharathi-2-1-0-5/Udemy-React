@@ -39,3 +39,8 @@ menu {
   border-radius: 8px;
 
 }
+
+.menu a {
+  text-decoration: none;
+  color: rgb(37, 36, 36);
+}

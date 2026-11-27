@@ -1,5 +1,5 @@
 import React from "react";
-import "./Menu.css"
+import "../styles/menu.css"
 
 function Menu() {
 
@@ -18,7 +18,7 @@ function Menu() {
     return (
         <div className="menu">
             {categories.map((item, index) => (
-                <a className="menu-item" key={index} href="#">
+                <a className="menu-item" key={index}  href="">
                     {item}
                 </a>
             ))}
