@@ -15,15 +15,15 @@ function Menu() {
         "Music"
     ];
 
-    return (
-        <div className="menu">
-            {categories.map((item, index) => (
-                <a className="menu-item" key={index}  href="">
-                    {item}
-                </a>
-            ))}
-        </div>
-    );
+  return (
+    <div className="menu">
+        {categories.map((item, index) => (
+            <span className="menu-item" key={index}>
+                {item}
+            </span>
+        ))}
+    </div>
+);
 }
 
 export default Menu;

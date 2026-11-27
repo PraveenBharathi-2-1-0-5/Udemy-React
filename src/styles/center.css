@@ -475,7 +475,11 @@ p {
   color: oklch(86.3% .0733 291.71);
 }
 
-.footer a {
-  text-decoration: none;
-  color: white;
+.cookie,
+.language {
+    background: none;
+    border: none;
+    color: inherit;
+    font: inherit;
+    cursor: pointer;
 }
